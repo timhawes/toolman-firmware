@@ -65,6 +65,7 @@ jobs:
             fi
           fi
         done
+        xz firmware/*.elf
     - name: Inventory
       run: |
         ls -l
